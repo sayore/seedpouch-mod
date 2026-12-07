@@ -1,0 +1,10 @@
+{
+  "itemGroup.seedpouch": "SeedPouch",
+  "item.seedpouch.seed_pouch": "Samenbeutel",
+  "tooltip.seedpouch.active": "Aktiv: %s (x%s)",
+  "tooltip.seedpouch.stored": "Gelagert: %s Items (%s Sorten)",
+  "tooltip.seedpouch.autopickup_on": "Auto-Aufsammeln: AN",
+  "tooltip.seedpouch.autopickup_off": "Auto-Aufsammeln: AUS",
+  "tooltip.seedpouch.hint": "Rechtsklick in Luft: Öffnen | Auf Block: Pflanzen",
+  "jei.seedpouch.seed_pouch.info": "Günstiger Early-Game-Beutel für bis zu 65.536 Stück pro Sorte aller Vanilla- & Mod-Seeds, Setzlinge und Pflanzen (Pam's HarvestCraft, Farmer's Delight, Croptopia usw.). Mit Auto-Pickup und direktem Pflanzen!"
+}

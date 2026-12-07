@@ -1,0 +1,10 @@
+{
+  "itemGroup.seedpouch": "SeedPouch",
+  "item.seedpouch.seed_pouch": "Seed Pouch",
+  "tooltip.seedpouch.active": "Active: %s (x%s)",
+  "tooltip.seedpouch.stored": "Stored: %s items (%s types)",
+  "tooltip.seedpouch.autopickup_on": "Auto-Pickup: ON",
+  "tooltip.seedpouch.autopickup_off": "Auto-Pickup: OFF",
+  "tooltip.seedpouch.hint": "Right-Click air to open, block to plant",
+  "jei.seedpouch.seed_pouch.info": "Cheap early-game pouch holding up to 65,536 of every Vanilla & modded seed, sapling, and plantable (Pam's HarvestCraft, Farmer's Delight, Croptopia, etc.). Supports Auto-Pickup and direct planting!"
+}
