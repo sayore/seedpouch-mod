@@ -1,6 +1,6 @@
 # SeedPouch (`seedpouch-mod`)
 
-A **NeoForge 1.21.1** dirt-cheap early-game **Seed Pouch** that stores all Vanilla & modded seeds, saplings, and plantables (**Pam's HarvestCraft 2**, **Farmer's Delight**, **Croptopia**, **Mystical Agriculture**, etc.) up to **65,536 per type**.
+A **Minecraft 1.21.1 (NeoForge & Fabric) & 1.20.1 (Forge & Fabric)** dirt-cheap early-game **Seed Pouch** that stores all Vanilla & modded seeds, saplings, and plantables (**Pam's HarvestCraft 2**, **Farmer's Delight**, **Croptopia**, **Mystical Agriculture**, etc.) up to **65,536 per type**.
 
 ![SeedPouch UI](./docs/screenshots/seedpouch_01_ui.png)
 
@@ -16,4 +16,19 @@ A **NeoForge 1.21.1** dirt-cheap early-game **Seed Pouch** that stores all Vanil
 ```bash
 ./gradlew build
 ./gradlew runVisualTest
+```
+
+## Supported Versions & Modloaders
+
+| Minecraft | Loaders | Java | Release Asset |
+|---|---|---|---|
+| **1.21.1** | NeoForge, Fabric | 21 | `seedpouch-1.21.1-neoforge.jar`, `seedpouch-1.21.1-fabric.jar` |
+| **1.20.1** | Forge, Fabric | 17 | `seedpouch-1.20.1-forge.jar`, `seedpouch-1.20.1-fabric.jar` |
+
+> **Install**: Download the JAR matching your Minecraft version and modloader from [GitHub Releases](https://github.com/sayore/seedpouch-mod/releases) and place it in your `mods/` folder (client & server). Fabric builds require **Fabric API**.
+
+## Building All Targets
+```bash
+./build-matrix.sh        # Builds all 4 targets (1.21.1 NeoForge/Fabric + 1.20.1 Forge/Fabric)
+./collect-jars.sh        # Collects all 4 JARs + SHA256SUMS.txt into dist/
 ```

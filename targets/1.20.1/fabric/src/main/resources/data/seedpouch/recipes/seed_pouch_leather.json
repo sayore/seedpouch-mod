@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SLS",
+    "LXL",
+    "SLS"
+  ],
+  "key": {
+    "S": { "item": "minecraft:string" },
+    "L": { "item": "minecraft:leather" },
+    "X": { "tag": "seedpouch:recipe_seeds" }
+  },
+  "result": {
+    "item": "seedpouch:seed_pouch",
+    "count": 1
+  }
+}

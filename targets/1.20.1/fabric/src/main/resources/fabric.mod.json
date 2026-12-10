@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${mod_version}",
+  "name": "${mod_name}",
+  "description": "${mod_description}",
+  "authors": [
+    "${mod_authors}"
+  ],
+  "license": "${mod_license}",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.seedpouch.fabric.SeedPouchFabric"
+    ],
+    "client": [
+      "com.seedpouch.fabric.SeedPouchFabricClient"
+    ],
+    "jei_mod_plugin": [
+      "com.seedpouch.compat.jei.SeedPouchJeiPlugin"
+    ]
+  },
+  "mixins": [
+    "seedpouch.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
